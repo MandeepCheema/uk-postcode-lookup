@@ -1,0 +1,7 @@
+name = "uk-postcode-lookup"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+
+[[kv_namespaces]]
+binding = "RATE_LIMIT_KV"
+id = "180fa69efbc84d669c456c1ee55531ee"
